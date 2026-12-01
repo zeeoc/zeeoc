@@ -1,6 +1,5 @@
-# Hi there 👋, I'm Arif
-
-### Data Analyst
+<h1 align="center">Hi there 👋, I'm Arif</h1>
+<h3 align="center">Data Analyst</h3>
 
 - 🌱 I’m currently learning **Power BI, Python, SQL, Excel, Tableau**
 - 📫 How to reach me **zeeoccc@gmail.com**
