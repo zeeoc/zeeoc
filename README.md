@@ -43,10 +43,4 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
----
 
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zeeoc&show_icons=true&theme=default&hide_border=true" alt="Arif's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zeeoc&layout=compact&theme=default&hide_border=true" alt="Top Languages" height="165" />
-</p>
